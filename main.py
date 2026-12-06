@@ -1,8 +1,12 @@
+
+from listar_gastos import mostrar_gastos
+from total_gastos import mostrar_total
+
 while True:
     print(
 """
 ========================================
- MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS
+ MIBOLSILLO - CONTROL DE GASTOS PERSONALES
 ========================================
 1. Registrar gasto
 2. Listar gastos
@@ -16,9 +20,9 @@ while True:
     if opcion == "1":
 
     elif opcion == "2":
-
+        mostrar_gastos()
     elif opcion == "3":
-
+        mostrar_total()
     elif opcion == "4":
         print("Saliendo de MiBolsillo...")
         break
