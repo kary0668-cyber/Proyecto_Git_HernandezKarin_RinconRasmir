@@ -9,3 +9,13 @@ def registrar_nuevo_gasto():
 
     descripcion = str(input("Dime la descripcion de tu producto: "))
     categoria = str(input("Dime la categoria de tu producto: "))
+    
+    while True:
+        try:
+            valor = float(input("Dime el valor de tu gasto: "))
+            if valor <= 0:
+                print("Error: El valor debe ser mayor que cero.")
+            else:
+                break
+        except ValueError:
+            print("Error: Debe ingresar un valor numerico válido.")
