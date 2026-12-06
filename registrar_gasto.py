@@ -12,7 +12,13 @@ while True:
         print("Error: La descripcion no puede estar vacia.")
     else:
         break
-    categoria = str(input("Dime la categoria de tu producto: "))
+    
+while True:
+    categoria = input("Dime la categoria de tu producto: ").strip()
+    if categoria == "":
+        print("Error: La categoria no puede estar vacia.")
+    else:
+        break
     
     while True:
         try:
