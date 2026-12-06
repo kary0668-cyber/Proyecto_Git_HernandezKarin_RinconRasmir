@@ -6,7 +6,7 @@ while True:
     print(
 """
 ========================================
- MIBOLSILLO - CONTROL DE GASTOS PERSONALES
+ MIBOLSILLO - CONTROL DE GASTOS PERSONALES :)
 ========================================
 1. Registrar gasto
 2. Listar gastos
