@@ -2,6 +2,8 @@
 from listar_gastos import mostrar_gastos
 from total_gastos import mostrar_total
 
+from registrar_gasto import registrar_nuevo_gasto
+
 while True:
     print(
 """
@@ -18,7 +20,7 @@ while True:
     opcion = input("Seleccione una opcion: ")
 
     if opcion == "1":
-
+        registrar_nuevo_gasto()
     elif opcion == "2":
         mostrar_gastos()
     elif opcion == "3":
