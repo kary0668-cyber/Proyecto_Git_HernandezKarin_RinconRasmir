@@ -1,13 +1,12 @@
 
 
-
 from registrar_gasto import registrar_nuevo_gasto
 
 while True:
     print(
 """
 ========================================
- MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS
+ MIBOLSILLO - SISTEMA FINANCIERO UNIDOS
 ========================================
 1. Registrar gasto
 2. Listar gastos
