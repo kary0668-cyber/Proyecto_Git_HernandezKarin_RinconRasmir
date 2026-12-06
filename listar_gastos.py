@@ -13,3 +13,6 @@ def mostrar_gastos():
         return
     with open("base_datos.json", "r", encoding="utf-8") as archivo:
         lista_gastos = json.load(archivo)
+    if not lista_gastos:
+        print("No hay gastos registrados")
+        return
