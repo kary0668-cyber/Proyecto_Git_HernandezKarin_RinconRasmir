@@ -6,8 +6,12 @@ def registrar_nuevo_gasto():
         with open("base_datos.json", "w", encoding="utf-8") as archivo:
             json.dump([], archivo)
 
-
-    descripcion = str(input("Dime la descripcion de tu producto: "))
+while True:
+    descripcion = input("Dime la descripcion de tu producto: ").strip()
+    if descripcion == "":
+        print("Error: La descripcion no puede estar vacia.")
+    else:
+        break
     categoria = str(input("Dime la categoria de tu producto: "))
     
     while True:
