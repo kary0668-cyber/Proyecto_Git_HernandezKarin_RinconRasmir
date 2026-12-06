@@ -19,3 +19,13 @@ def registrar_nuevo_gasto():
                 break
         except ValueError:
             print("Error: Debe ingresar un valor numerico válido.")
+            
+    with open("base_datos.json", "r", encoding="utf-8") as archivo:
+        lista_gastos = json.load(archivo)
+
+    nuevo_gasto = {
+    "descripcion": descripcion,
+    "categoria": categoria,
+    "valor": valor
+    }
+    lista_gastos.append(nuevo_gasto)
