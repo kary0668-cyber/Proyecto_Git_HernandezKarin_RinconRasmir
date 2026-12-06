@@ -29,3 +29,8 @@ def registrar_nuevo_gasto():
     "valor": valor
     }
     lista_gastos.append(nuevo_gasto)
+    
+    with open("base_datos.json", "w", encoding="utf-8") as archivo:
+        json.dump(lista_gastos, archivo, indent=4, ensure_ascii=False)
+
+    print(f'Gasto "{descripcion}" registrado correctamente.')
