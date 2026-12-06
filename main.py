@@ -1,3 +1,8 @@
+
+
+
+from registrar_gasto import registrar_nuevo_gasto
+
 while True:
     print(
 """
@@ -14,7 +19,7 @@ while True:
     opcion = input("Seleccione una opcion: ")
 
     if opcion == "1":
-
+        registrar_nuevo_gasto()
     elif opcion == "2":
 
     elif opcion == "3":
