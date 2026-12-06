@@ -7,3 +7,10 @@ def mostrar_total():
     if not os.path.exists("base_datos.json"):
         print("No hay gastos registrados")
         return
+
+    with open("base_datos.json", "r", encoding="utf-8") as archivo:
+        lista_gastos = json.load(archivo)
+
+    if not lista_gastos:
+        print("No hay gastos registrados")
+        return
