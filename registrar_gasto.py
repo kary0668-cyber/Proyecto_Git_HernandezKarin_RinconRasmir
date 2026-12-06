@@ -8,7 +8,12 @@ def registrar_nuevo_gasto():
 
 
     descripcion = str(input("Dime la descripcion de tu producto: "))
-    categoria = str(input("Dime la categoria de tu producto: "))
+while True:
+    categoria = input("Dime la categoria de tu producto: ").strip()
+    if categoria == "":
+        print("Error: La categoria no puede estar vacia.")
+    else:
+        break
     
     while True:
         try:
