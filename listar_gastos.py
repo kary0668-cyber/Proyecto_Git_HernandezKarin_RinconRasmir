@@ -16,3 +16,5 @@ def mostrar_gastos():
     if not lista_gastos:
         print("No hay gastos registrados")
         return
+    for gasto in lista_gastos:
+        print(f'{gasto["descripcion"]} | {gasto["categoria"]} | ${gasto["valor"]}')
