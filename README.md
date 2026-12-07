@@ -122,13 +122,13 @@ En este archivo se revisaron los cambios del menú y las importaciones de los m�
 ![Comparación del conflicto en main.py](imagenes/06_conflicto_main.jpeg)
 
 
-### ¿Por qué se eligieron resolver el conflicto con Accept Incoming Change (Aceptar cambio entrante):?
+### ¿Por qué se eligieron resolver el conflicto con Accept Current Change (Aceptar cambio actual):?
 
-Se conservaron los fragmentos que permitían integrar correctamente las funciones de ambos integrantes y mantener las validaciones sin duplicar código. Se descartaron las partes repetidas o incompatibles para dejar una única versión funcional de cada bloque.
+Se usó este porque se quería permitir la carga de la validación de los datos a recibir, ambas funciones eran necesarias para el funcionamiento
 
 ### revertir en `registrar_gasto.py`
 
-El comando `git revert ID_COMMIT` permite deshacer los efectos de un commit creando otro commit que registra la reversión, sin eliminar el historial anterior.
+git revert crea un nuevo commit que deshace exactamente los cambios introducidos por un commit anterior, sin borrar ni modificar el historial existente del proyecto.
 
 ![Haciendo revert](imagenes/07_haciendo_git_revert.jpeg)
 
