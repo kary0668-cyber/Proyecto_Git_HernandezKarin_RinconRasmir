@@ -1,9 +1,22 @@
-
+# Archivos compilados y caché de Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
+# Entornos virtuales
 .venv/
 venv/
+env/
 
+# Variables de entorno y archivos sensibles
 .env
-gastos.txt
+.env.local
+
+# Archivos temporales y del sistema operativo
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Datos locales de prueba generados por el programa
+base_datos.json
